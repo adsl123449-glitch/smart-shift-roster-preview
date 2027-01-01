@@ -1,4 +1,4 @@
-const CACHE_NAME = "smart-roster-v3-preview-cache-2";
+const CACHE_NAME = "smart-roster-v3-preview-cache-3";
 const APP_FILES = [
   "./",
   "./index.html",
