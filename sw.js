@@ -1,9 +1,10 @@
-const CACHE_NAME = "smart-roster-v3-preview-cache-3";
+const CACHE_NAME = "smart-roster-v3-preview-cache-4";
 const APP_FILES = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./icon.svg",
+  "./apple-touch-icon.png",
 ];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)));
